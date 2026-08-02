@@ -10,3 +10,32 @@ The workflow includes:
 - Logistic Regression classifier
 - Classification report
 - Confusion matrix
+
+Dataset: AG News
+
+Classes:
+
+- World
+- Sports
+- Business
+- Sci/Tech
+
+Model:
+
+- Logistic Regression
+
+Vectorizer:
+
+- TF-IDF
+- max_features = 5000
+- ngram_range = (1,2)
+
+Results
+Accuracy: 0.89
+
+pandas
+numpy
+scikit-learn
+spacy
+matplotlib
+seaborn
