@@ -30,8 +30,11 @@ Vectorizer:
 - max_features = 5000
 - ngram_range = (1,2)
 
-Results
+Results:
+
 Accuracy: 0.89
+
+Requirements:
 
 pandas
 numpy
