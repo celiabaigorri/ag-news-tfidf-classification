@@ -1,0 +1,10 @@
+# Conjunto de datos
+
+El conjunto de datos «AG News» utilizado en este proyecto lo proporciona el curso.
+
+Coloca los siguientes archivos en este directorio antes de ejecutar el cuaderno:
+
+- `ag_news_train.csv`
+- `ag_news_test.csv`
+
+Los archivos del conjunto de datos no están incluidos en este repositorio público.
