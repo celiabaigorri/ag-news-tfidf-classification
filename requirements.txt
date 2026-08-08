@@ -1,6 +1,5 @@
-pandas
-numpy
-scikit-learn
-spacy
-matplotlib
-seaborn
+scikit-learn: 1.6.1
+spacy: 3.8.14
+pandas: 2.2.2
+numpy: 2.0.2
+Collecting en-core-web-sm==3.8.0
